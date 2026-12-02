@@ -5,6 +5,7 @@ print(np.sqrt(arr))
 print(np.square(arr))
 
 # arr2 = np.array([-10,-20,-30])
+
 # print(np.abs(arr2))
 arr2 = np.array([30,20,10,23])
 
