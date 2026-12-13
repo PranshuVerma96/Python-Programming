@@ -28,4 +28,26 @@ print(result)
 result2 = list(map(lambda x : x*30,list1))
 print(result2)
 
+numbers = [10,20,30,40]
 
+for item in numbers:
+  print(item)
+  
+
+# for each with dictionary 
+
+myDict = {
+  "name" : "Pranshu",
+  "age" : 30,
+  "Course" : "MCA"
+} 
+
+for key , value in myDict.items():
+  print(key,value)
+
+
+for key in myDict.keys():
+  print(key)
+  
+for value in myDict.values():
+  print(value)  
